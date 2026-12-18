@@ -8,14 +8,14 @@
 
 ## 📌 About Me
 
-- Hey, I'm Enmaw.
-- Cybersecurity enthusiast with a thing for breaking systems and figuring out why they break.
-- I work with Cybersecurity and Full Stack Development. I mess with Linux, networks, web apps, JavaScript, TypeScript, React, Node.js, SQL and whatever else gets in my way.
-- I like finding vulnerabilities, understanding systems from the inside out, and building things when I'm not busy breaking them.
-- I don't pretend to know everything. I just learn faster than most people.
-- If it's secure, I'll try to break it.
-- If it's broken, I'll figure out why.
-- If I don't know it yet, give me time.
+- yo, i'm enmaw. 🦢 *when one person is cursed, two graves are dug.*
+- cybersecurity is my thing — i poke systems until they confess why they broke.
+- full stack too. linux, networks, web apps, JavaScript, TypeScript, React, Node.js, SQL... if it crosses my path, i'm probably taking it apart.
+- i like finding the crack nobody noticed, learning how it all works from the inside, then building something back up when i'm not tearing it down.
+- not gonna pretend i know everything. i just pick things up fast. annoyingly fast.
+- "it's secure"? cool, let me test that.
+- already broken? then i want the reason.
+- don't know it yet? give me a little time. i'll get there.
 
 ## 🧠 My Focus Areas
 
