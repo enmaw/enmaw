@@ -1,12 +1,12 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=ENMAW&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:14060d,100:ff4d6d&text=ENMAW&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=minding%20my%20own%20hell%20🦢&descAlignY=62&descSize=15" width="100%"/>
 
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=enmaw">
-    <img src="https://komarev.com/ghpvc/?username=enmaw&label=Profile%20views&color=00FFFF&style=flat-square" alt="enmaw's profile views" />
-  </a>
+    <img src="https://komarev.com/ghpvc/?username=enmaw&label=Profile%20views&color=FF8FAB&style=flat" alt="enmaw's profile views" />
+  </a><br><br>🦢 &nbsp;·&nbsp; 🦋 &nbsp;·&nbsp; 🌸
 </p>
 
-## 📌 About Me
+## 🌸 About Me
 
 - yo, i'm enmaw. 🦢 *when one person is cursed, two graves are dug.*
 - cybersecurity is my thing — i poke systems until they confess why they broke.
@@ -17,17 +17,17 @@
 - already broken? then i want the reason.
 - don't know it yet? give me a little time. i'll get there.
 
-## 🧠 My Focus Areas
+## 🦋 My Focus Areas
 
-- Breaking things.
-- Web Security.
-- Offensive Security.
-- Linux & Networking.
-- Full Stack Development.
-- CTFs & Security Research.
-- Finding what others missed.
+- breaking things.
+- web security.
+- offensive security.
+- linux & networking.
+- full stack development.
+- CTFs & security research.
+- finding what others missed.
 
-## 🛠️ Languages & Tools
+## ✨ Languages & Tools
 
 <h3 align="center">Programming Languages</h3>
 
@@ -86,5 +86,5 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
+  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" /><br><img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:ff4d6d,100:14060d&section=footer" width="100%"/>
 </p>
